@@ -1,7 +1,5 @@
 # SpringBoot-Project 코딩 학습관리 솔루션
-- 배포 URL : (http://www.groupsone.site/)
-- Test ID : coding808
-- Test PW : 1234
+> 학원 팀 프로젝트(2024.03 ~ 04). AWS에 배포해 운영했으며 지금은 배포를 종료했습니다.
 
 ### 프로젝트 소개 
 교육자의 수강생 개별 관리의 어려움때문에 강사와 수강생 질문 게시판
